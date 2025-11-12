@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John",
+      "email": "john.123@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Mickey",
+      "email": "mickey.456@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Donald",
+      "email": "donald.789@gmail.com"
+    },
+    {
+      "id": "78c7",
+      "name": "Strangers",
+      "email": "727724eucy083@skcet.ac.in"
+    },
+    {
+      "id": "140d",
+      "name": "cd",
+      "email": "727724eucy083@skcet.ac.in"
+    }
+  ]
+}
